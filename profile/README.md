@@ -27,14 +27,21 @@ Tools for technical Minecraft servers that do not break vanilla.
 
 | Project | What it is | Latest |
 | --- | --- | --- |
-| **[BotInventory](https://github.com/CodeW4VE/BotInventory-Carpet)** | View and manage fake player inventories and ender chests by right-click or command, without stopping the farm. | `1.0.0` |
-| **[MankeDoMath](https://github.com/CodeW4VE/MankeDoMath)** | A calculator that **knows what a shulker box is**. Farm rates, item counts and timings without leaving the game, with stacks, shulker boxes, ticks and chunks as real units: `5sb / 2h` works out to items per hour on its own. | `1.1.0` |
-| **[MankeList](https://github.com/CodeW4VE/MankeList)** | Material list for whatever you are building: `/ml`, a HUD overlay, and an optional Discord board that tracks what is still missing. | `1.0.0` |
-| **[MinimapSync](https://github.com/CodeW4VE/minimap-sync)**<br><sub>fork of [Earthcomputer/minimap-sync](https://github.com/Earthcomputer/minimap-sync)</sub> | Server-side waypoint sync for Xaero's Minimap, kept working on current Xaero releases instead of crashing them. | `1.2.3-w4ve.1` |
-| **[RegionCast](https://github.com/CodeW4VE/RegionCast)** | Pull **region files** from another server's world into this one, picked off a map where one tile is one region. Single chunks too, when a whole region is more than you wanted, and the last few updates stay undoable. | `1.0.1` |
-| **[RipDeepslate](https://github.com/CodeW4VE/RipDeepslate)** | Deepslate mines **exactly like stone** with a netherite pickaxe, instant with Efficiency V + Haste II. No ghost blocks, no crack animation. | `1.0.0` |
-| **[ShapeBoard](https://github.com/CodeW4VE/ShapeBoard)** | Scoreboards for areas of **any shape**, not just boxes. Outline the zone with blocks in the sky, every block broken or placed inside counts, and a per-player sidebar leaderboard appears when you walk in. | `1.7.0` |
-| **[WorldEaterNotifier](https://github.com/CodeW4VE/WorldEaterNotifier)** | Watches world eaters and trenchers and pings **Discord** when one stops or gets obstructed, with per-event ping control so you only get the alerts you want. | `1.3.0` |
+| **[BotInventory](https://github.com/CodeW4VE/BotInventory-Carpet)** | View and manage fake player inventories and ender chests by right-click or command, without stopping the farm. | `1.0.1` |
+| **[MankeDoMath](https://github.com/CodeW4VE/MankeDoMath)** | A calculator that **knows what a shulker box is**. Farm rates, item counts and timings without leaving the game, with stacks, shulker boxes, ticks and chunks as real units: `5sb / 2h` works out to items per hour on its own. | `1.2.1` |
+| **[ShapeBoard](https://github.com/CodeW4VE/ShapeBoard)** | Scoreboards for areas of **any shape**, not just boxes. Outline the zone with blocks in the sky, every block broken or placed inside counts, and a per-player sidebar leaderboard appears when you walk in. | `1.7.1` |
+| **[WorldEaterNotifier](https://github.com/CodeW4VE/WorldEaterNotifier)** | Watches world eaters and trenchers and pings **Discord** when one stops or gets obstructed, with per-event ping control so you only get the alerts you want. | `1.3.1` |
+
+## Client and server mods
+
+*Install the matching jars on each side for HUD, map and synchronization features. MankeList and RegionCast also work through server commands without their optional client UI.*
+
+| Project | What it is | Latest |
+| --- | --- | --- |
+| **[MankeList](https://github.com/CodeW4VE/MankeList)** | Material list for whatever you are building: `/ml`, a HUD overlay, and an optional Discord board that tracks what is still missing. | `1.0.1` |
+| **[MinimapSync](https://github.com/CodeW4VE/minimap-sync)**<br><sub>fork of [Earthcomputer/minimap-sync](https://github.com/Earthcomputer/minimap-sync)</sub> | Share server waypoints and custom icons with Xaero's Minimap or VoxelMap. | `1.2.3-w4ve.2` |
+| **[RegionCast](https://github.com/CodeW4VE/RegionCast)** | Pull **region files** from another server's world into this one, picked off a map where one tile is one region. Single chunks too, when a whole region is more than you wanted, and the last few updates stay undoable. | `1.0.2` |
+| **[RipDeepslate](https://github.com/CodeW4VE/RipDeepslate)** | Deepslate mines **exactly like stone** with a netherite pickaxe, instant with Efficiency V + Haste II. No ghost blocks, no crack animation. | `1.0.1` |
 
 ## Client mods
 
@@ -42,7 +49,7 @@ Tools for technical Minecraft servers that do not break vanilla.
 
 | Project | What it is | Latest |
 | --- | --- | --- |
-| **[Beaconator](https://github.com/CodeW4VE/Beaconator)** | Plan a beacon perimeter before you place a single beacon: ring grid from one point, real coverage volumes, and beams shooting up where a beacon is still missing. | `2.2.0` |
+| **[Beaconator](https://github.com/CodeW4VE/Beaconator)** | Plan a beacon perimeter before you place a single beacon: ring grid from one point, real coverage volumes, and beams shooting up where a beacon is still missing. | `2.3.2` |
 | **[WaveMotes](https://github.com/CodeW4VE/WaveMotes)** | Type `:emote:` in chat, pick from a `/`-style popup. Emotes baked into the jar and rendered client-side, plus optional Discord emojis. | `2.0.1` |
 
 ## MCDReforged plugins
@@ -63,7 +70,7 @@ Tools for technical Minecraft servers that do not break vanilla.
 | Project | What it is | Latest |
 | --- | --- | --- |
 | **[Discord To-Do Board](https://github.com/CodeW4VE/discord-todo-board)** | A live project board inside a Discord channel, all buttons, no web app. One board or many, optional HTTP webhook. | `1.0.0` |
-| **[Schem Converter](https://github.com/CodeW4VE/Schem-Converter)** | Converts `.litematic` files between NBT versions 4, 5, 6 and 7, so old schematics open in newer Litematica and the other way round. | `1.0.0` |
+| **[Schem Converter](https://github.com/CodeW4VE/Schem-Converter)** | Converts `.litematic` files between NBT versions 4, 5, 6 and 7, so old schematics open in newer Litematica and the other way round. | `1.1.0` |
 | **[WaveMotes Server](https://github.com/CodeW4VE/WaveMotes-Server)** | The server side: resource-pack generator and chat injector so **everyone**, even vanilla clients, sees the emotes, bridged to Discord across servers. | `2.0.0` |
 
 ## In the works
